@@ -1,5 +1,5 @@
 {
-  "_updated_at": "2026-11-29T06:41:43.593Z",
+  "_updated_at": "2026-11-29T06:42:44.650Z",
   "_updated_by": "ipad",
   "data": {
     "banli_streak_banli_homework_2026-09-25": 0,
@@ -1093,7 +1093,7 @@
             {
               "id": "mb0d6yqw",
               "text": "数学：校内外",
-              "done": false
+              "done": true
             },
             {
               "id": "4y4h9zgx",
@@ -1103,7 +1103,7 @@
           ]
         }
       ],
-      "_updated_at": 1795934500681
+      "_updated_at": 1795934561578
     },
     "banli_streak_banli_homework_2026-09-26": 0,
     "banli_homework_2026-10-14": {

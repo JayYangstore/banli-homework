@@ -1,5 +1,5 @@
 {
-  "_updated_at": "2026-12-08T09:59:11.000Z",
+  "_updated_at": "2026-12-08T10:23:39.000Z",
   "_updated_by": "hermes",
   "data": {
     "banli_homework_2026-11-30": {
@@ -3092,7 +3092,7 @@
       ]
     },
     "banli_homework_2026-12-08": {
-      "_updated_at": 1796723951301,
+      "_updated_at": 1796725419131,
       "subjects": [
         {
           "name": "英语",
@@ -3138,7 +3138,23 @@
         {
           "name": "科学",
           "emoji": "📌",
-          "items": []
+          "items": [
+            {
+              "id": "it04d9s4",
+              "text": "背诵《知》第三单元第6课",
+              "done": false
+            },
+            {
+              "id": "kd0i5qy6",
+              "text": "完成练习运动和能量",
+              "done": false
+            },
+            {
+              "id": "cc5i3gss",
+              "text": "完成第五课后半页",
+              "done": false
+            }
+          ]
         }
       ]
     }

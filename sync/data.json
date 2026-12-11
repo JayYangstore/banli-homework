@@ -1,5 +1,5 @@
 {
-  "_updated_at": "2026-12-10T09:37:20.000Z",
+  "_updated_at": "2026-12-11T08:48:09.000Z",
   "_updated_by": "hermes",
   "data": {
     "banli_homework_2026-11-30": {
@@ -3177,6 +3177,47 @@
             },
             {
               "id": "d4hhi4jk",
+              "text": "E英语宝",
+              "done": false
+            }
+          ]
+        },
+        {
+          "name": "语文",
+          "emoji": "📖",
+          "items": []
+        },
+        {
+          "name": "数学",
+          "emoji": "🔢",
+          "items": []
+        },
+        {
+          "name": "科学",
+          "emoji": "📌",
+          "items": []
+        }
+      ]
+    },
+    "banli_homework_2026-12-11": {
+      "_updated_at": 1796978889903,
+      "subjects": [
+        {
+          "name": "英语",
+          "emoji": "🔤",
+          "items": [
+            {
+              "id": "znrea487",
+              "text": "《学评》U6全部内容P36-39，要做听力，要涂色",
+              "done": false
+            },
+            {
+              "id": "4luby6z7",
+              "text": "默写纸U6",
+              "done": false
+            },
+            {
+              "id": "hk2t24rw",
               "text": "E英语宝",
               "done": false
             }

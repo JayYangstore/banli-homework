@@ -1,5 +1,5 @@
 {
-  "_updated_at": "2026-12-17T05:44:43.000Z",
+  "_updated_at": "2026-12-17T10:46:52.000Z",
   "_updated_by": "hermes",
   "data": {
     "banli_homework_2026-11-30": {
@@ -3314,7 +3314,7 @@
       ]
     },
     "banli_homework_2026-12-17": {
-      "_updated_at": 1797486283709,
+      "_updated_at": 1797504412071,
       "subjects": [
         {
           "name": "英语",
@@ -3340,7 +3340,23 @@
         {
           "name": "语文",
           "emoji": "📖",
-          "items": []
+          "items": [
+            {
+              "id": "zlgn2j24",
+              "text": "堂P44",
+              "done": false
+            },
+            {
+              "id": "hvlzv9gu",
+              "text": "《补充练习》P77-78",
+              "done": false
+            },
+            {
+              "id": "9psbzml1",
+              "text": "读语文书P93-94两遍",
+              "done": false
+            }
+          ]
         },
         {
           "name": "数学",

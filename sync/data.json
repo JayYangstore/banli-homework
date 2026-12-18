@@ -1,5 +1,5 @@
 {
-  "_updated_at": "2026-12-18T04:10:53.000Z",
+  "_updated_at": "2026-12-18T08:53:01.000Z",
   "_updated_by": "hermes",
   "data": {
     "banli_homework_2026-11-30": {
@@ -3371,12 +3371,28 @@
       ]
     },
     "banli_homework_2026-12-18": {
-      "_updated_at": 1797567053207,
+      "_updated_at": 1797583981640,
       "subjects": [
         {
           "name": "英语",
           "emoji": "🔤",
-          "items": []
+          "items": [
+            {
+              "id": "a8nke413",
+              "text": "抄写书本P77的短语和句子（英2中1）",
+              "done": false
+            },
+            {
+              "id": "yrv87qax",
+              "text": "E英语宝",
+              "done": false
+            },
+            {
+              "id": "4gwk2b41",
+              "text": "自画像A4大小，要有英语介绍（参考书本P46）",
+              "done": false
+            }
+          ]
         },
         {
           "name": "语文",

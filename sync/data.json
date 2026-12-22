@@ -1,5 +1,5 @@
 {
-  "_updated_at": "2026-12-22T08:24:56.000Z",
+  "_updated_at": "2026-12-22T08:25:43.000Z",
   "_updated_by": "hermes",
   "data": {
     "banli_homework_2026-11-30": {
@@ -3474,7 +3474,7 @@
       ]
     },
     "banli_homework_2026-12-22": {
-      "_updated_at": 1797927896499,
+      "_updated_at": 1797927943441,
       "subjects": [
         {
           "name": "英语",
@@ -3489,7 +3489,23 @@
         {
           "name": "数学",
           "emoji": "🔢",
-          "items": []
+          "items": [
+            {
+              "id": "0j3mife6",
+              "text": "堂练本P44",
+              "done": false
+            },
+            {
+              "id": "862f65n3",
+              "text": "订正堂练本P43",
+              "done": false
+            },
+            {
+              "id": "jqy3z7bo",
+              "text": "课本P83-84",
+              "done": false
+            }
+          ]
         },
         {
           "name": "科学",

@@ -1,5 +1,5 @@
 {
-  "_updated_at": "2026-12-22T08:25:43.000Z",
+  "_updated_at": "2026-12-23T08:12:20.000Z",
   "_updated_by": "hermes",
   "data": {
     "banli_homework_2026-11-30": {
@@ -3517,6 +3517,47 @@
               "done": false
             }
           ]
+        }
+      ]
+    },
+    "banli_homework_2026-12-23": {
+      "_updated_at": 1798013540001,
+      "subjects": [
+        {
+          "name": "英语",
+          "emoji": "🔤",
+          "items": [
+            {
+              "id": "f6c96gim",
+              "text": "抄书P77 U6句子（英2中1）",
+              "done": false
+            },
+            {
+              "id": "ewznhqnz",
+              "text": "家听U6单词",
+              "done": false
+            },
+            {
+              "id": "u4h9c68n",
+              "text": "E英语宝",
+              "done": false
+            }
+          ]
+        },
+        {
+          "name": "语文",
+          "emoji": "📖",
+          "items": []
+        },
+        {
+          "name": "数学",
+          "emoji": "🔢",
+          "items": []
+        },
+        {
+          "name": "科学",
+          "emoji": "📌",
+          "items": []
         }
       ]
     }
